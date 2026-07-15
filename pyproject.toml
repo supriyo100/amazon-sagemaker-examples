@@ -1,0 +1,49 @@
+[project]
+name = "amazon-sagemaker-examples"
+version = "0.1.0"
+description = "Amazon SageMaker ML Development Environment"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "accelerate",
+    "bitsandbytes",
+    "boto3",
+    "botocore",
+    "docker",
+    "einops",
+    "fastapi",
+    "fmeval",
+    "fsspec",
+    "huggingface_hub",
+    "ipykernel",
+    "jsonschema",
+    "kornia",
+    "langchain",
+    "langchain-community",
+    "mlflow",
+    "nltk",
+    "numpy",
+    "onnxruntime",
+    "pandas",
+    "peft",
+    "ppft",
+    "protobuf",
+    "pure-eval",
+    "pytest",
+    "requests",
+    "rich",
+    "s3fs",
+    "safetensors",
+    "sagemaker",
+    "sagemaker-mlflow",
+    "scikit-image",
+    "scikit-learn",
+    "scipy",
+    "shap",
+    "tokenizers",
+    "tqdm",
+    "transformers",
+    "urllib3",
+    "wandb",
+]
